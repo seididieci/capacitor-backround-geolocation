@@ -29,7 +29,7 @@
     "lodash": ">=4.17.21",
     "prettier": "^2.3.0",
     "prettier-plugin-java": "^2.8.1",
-    "rimraf": "^3.0.2",
+    "rimraf": "^6.1.5",
     "rollup": "^3.29.5",
     "swiftlint": "^1.0.1",
     "typescript": "^4.2.4"
